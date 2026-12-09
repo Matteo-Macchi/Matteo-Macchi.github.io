@@ -1,8 +1,12 @@
 {
   "_meta": {
     "source": "Asset Allocation Rossi — Alternatives - Final Model / Fund Reporting / Cash Flows",
-    "reviewDate": "2026-11-25",
-    "currency": "EUR"
+    "reviewDate": "2026-12-09",
+    "currency": "EUR",
+    "sourceNote": "13-line manager selection model; actual position ledger remains empty.",
+    "verificationBasis": "Public official managers & documented public class identity; not private data room",
+    "dataClassification": "Portfolio construction / NOT confirmed investment holdings",
+    "methodologyVersion": "2.0"
   },
   "clientId": "rossi-family",
   "status": "MODEL_PROPOSAL_NOT_EXECUTED",
@@ -15,41 +19,821 @@
     "xirr": null
   },
   "assetClassTargets": [
-    { "label": "Private Equity", "amount": 1500000, "weight": 30 },
-    { "label": "Venture Capital", "amount": 1000000, "weight": 20 },
-    { "label": "Private Credit", "amount": 1000000, "weight": 20 },
-    { "label": "Infrastructure", "amount": 750000, "weight": 15 },
-    { "label": "Hedge Funds", "amount": 750000, "weight": 15 }
+    {
+      "label": "Private Equity",
+      "amount": 1500000,
+      "weight": 30
+    },
+    {
+      "label": "Venture Capital",
+      "amount": 1000000,
+      "weight": 20
+    },
+    {
+      "label": "Private Credit",
+      "amount": 1000000,
+      "weight": 20
+    },
+    {
+      "label": "Infrastructure",
+      "amount": 750000,
+      "weight": 15
+    },
+    {
+      "label": "Hedge Funds",
+      "amount": 750000,
+      "weight": 15
+    }
   ],
   "geographicMandates": [
-    { "label": "Global / mixed", "amount": 2300000, "weight": 46 },
-    { "label": "Europe", "amount": 1775000, "weight": 35.5 },
-    { "label": "North America tilt", "amount": 550000, "weight": 11 },
-    { "label": "Asia / Emerging Markets", "amount": 375000, "weight": 7.5 }
+    {
+      "label": "Global / mixed",
+      "amount": 2300000,
+      "weight": 46
+    },
+    {
+      "label": "Europe",
+      "amount": 1775000,
+      "weight": 35.5
+    },
+    {
+      "label": "North America tilt",
+      "amount": 550000,
+      "weight": 11
+    },
+    {
+      "label": "Asia / Emerging Markets",
+      "amount": 375000,
+      "weight": 7.5
+    }
   ],
   "deploymentWaves": [
-    { "year": "2027", "amount": 3250000, "weight": 65 },
-    { "year": "2028", "amount": 1600000, "weight": 32 },
-    { "year": "2029", "amount": 150000, "weight": 3 }
+    {
+      "year": "2027",
+      "amount": 3250000,
+      "weight": 65
+    },
+    {
+      "year": "2028",
+      "amount": 1600000,
+      "weight": 32
+    },
+    {
+      "year": "2029",
+      "amount": 150000,
+      "weight": 3
+    }
   ],
   "structureMix": [
-    { "label": "Evergreen / ELTIF", "amount": 2500000, "weight": 50 },
-    { "label": "Closed-end access", "amount": 1750000, "weight": 35 },
-    { "label": "UCITS liquid alternatives", "amount": 750000, "weight": 15 }
+    {
+      "label": "Evergreen / ELTIF",
+      "amount": 2500000,
+      "weight": 50
+    },
+    {
+      "label": "Closed-end access",
+      "amount": 1750000,
+      "weight": 35
+    },
+    {
+      "label": "UCITS liquid alternatives",
+      "amount": 750000,
+      "weight": 15
+    }
   ],
   "investments": [
-    { "id":"PE01", "assetClass":"Private Equity", "sleeve":"Growth / Buyout core", "fund":"Schroders Capital Semi-Liquid Global Private Equity ELTIF", "manager":"Schroders Capital", "target":500000, "weight":10, "structure":"Evergreen ELTIF", "access":"Subscription", "currency":"EUR", "reference":"LU2487012853", "geography":"Global", "wave":"2027", "status":"Verify share class" },
-    { "id":"PE02", "assetClass":"Private Equity", "sleeve":"Secondaries", "fund":"Hamilton Lane Global Private Secondary Fund", "manager":"Hamilton Lane", "target":250000, "weight":5, "structure":"Evergreen", "access":"Subscription", "currency":"EUR", "reference":"LU3121017423", "geography":"Developed markets / North America tilt", "wave":"2027", "status":"Verify share class" },
-    { "id":"PE03", "assetClass":"Private Equity", "sleeve":"Asia / EM Growth & Buyout", "fund":"Creador VI", "manager":"Creador", "target":375000, "weight":7.5, "structure":"Closed-end", "access":"Indicative secondary", "currency":"USD", "reference":"Not applicable", "geography":"South and Southeast Asia", "wave":"2028", "status":"Access not confirmed" },
-    { "id":"PE04", "assetClass":"Private Equity", "sleeve":"Consumer / Buyout", "fund":"L Catterton Europe V", "manager":"L Catterton", "target":375000, "weight":7.5, "structure":"Closed-end", "access":"Indicative secondary", "currency":"EUR", "reference":"Not applicable", "geography":"Europe", "wave":"2028", "status":"Access not confirmed" },
-    { "id":"VC01", "assetClass":"Venture Capital", "sleeve":"Late-stage VC / Growth", "fund":"Hamilton Lane Global Venture Capital and Growth Fund", "manager":"Hamilton Lane", "target":600000, "weight":12, "structure":"Evergreen", "access":"Subscription", "currency":"EUR / USD class TBD", "reference":"To verify", "geography":"Global", "wave":"2027", "status":"Verify share class" },
-    { "id":"VC02", "assetClass":"Venture Capital", "sleeve":"Early-stage Europe / Israel", "fund":"Accel Europe & Israel Fund IX (2026 strategy)", "manager":"Accel", "target":250000, "weight":5, "structure":"Closed-end", "access":"Primary / secondary subject to availability", "currency":"USD", "reference":"Not applicable", "geography":"Europe / Israel", "wave":"2028", "status":"Vehicle to verify" },
-    { "id":"VC03", "assetClass":"Venture Capital", "sleeve":"Early VC / Series A-B Europe", "fund":"Dawn Capital V", "manager":"Dawn Capital", "target":150000, "weight":3, "structure":"Closed-end", "access":"Indicative secondary", "currency":"USD", "reference":"Not applicable", "geography":"Europe", "wave":"2029", "status":"Access not confirmed" },
-    { "id":"PC01", "assetClass":"Private Credit", "sleeve":"Senior secured direct lending", "fund":"Ares European Strategic Income ELTIF Fund", "manager":"Ares Management", "target":700000, "weight":14, "structure":"Evergreen ELTIF", "access":"Subscription", "currency":"EUR", "reference":"LU3091050016", "geography":"Europe", "wave":"2027", "status":"Verify share class" },
-    { "id":"PC02", "assetClass":"Private Credit", "sleeve":"Special Situations", "fund":"Banor Alternative Assets Special Situations II", "manager":"Banor Alternative Assets", "target":300000, "weight":6, "structure":"Closed-end RAIF", "access":"Indicative secondary", "currency":"EUR", "reference":"Not applicable", "geography":"Europe", "wave":"2028", "status":"Access not confirmed" },
-    { "id":"INF01", "assetClass":"Infrastructure", "sleeve":"Core / Core+", "fund":"Ardian Access Infrastructure ELTIF", "manager":"Ardian", "target":450000, "weight":9, "structure":"Evergreen ELTIF", "access":"Subscription", "currency":"EUR", "reference":"To verify", "geography":"Global / Europe focus to verify", "wave":"2027", "status":"Verify share class" },
-    { "id":"INF02", "assetClass":"Infrastructure", "sleeve":"Digital infrastructure", "fund":"DigitalBridge Partners III", "manager":"DigitalBridge", "target":300000, "weight":6, "structure":"Closed-end", "access":"Indicative secondary", "currency":"USD", "reference":"Not applicable", "geography":"Global / US tilt", "wave":"2028", "status":"Access not confirmed" },
-    { "id":"HF01", "assetClass":"Hedge Funds", "sleeve":"Macro / CTA", "fund":"Man AHL Trend Alternative", "manager":"Man Group", "target":450000, "weight":9, "structure":"UCITS", "access":"Subscription", "currency":"EUR hedged", "reference":"LU0428380124", "geography":"Global liquid derivatives", "wave":"2027", "status":"Confirm class" },
-    { "id":"HF02", "assetClass":"Hedge Funds", "sleeve":"Relative Value / Corporate Arbitrage", "fund":"AQR Corporate Arbitrage UCITS Fund", "manager":"AQR Capital Management", "target":300000, "weight":6, "structure":"UCITS", "access":"Subscription", "currency":"EUR", "reference":"LU2319525940", "geography":"Global", "wave":"2027", "status":"Confirm class" }
-  ]
+    {
+      "id": "PE01",
+      "assetClass": "Private Equity",
+      "sleeve": "Growth / Buyout core",
+      "fund": "Schroders Capital Semi-Liquid Global Private Equity ELTIF",
+      "manager": "Schroders Capital",
+      "target": 500000,
+      "weight": 10,
+      "structure": "Evergreen ELTIF",
+      "access": "Subscription",
+      "currency": "EUR",
+      "reference": "LU2487012853",
+      "geography": "Global",
+      "wave": "2027",
+      "status": "C Acc EUR class confirmed; order not executed",
+      "deploymentDescription": "Private companies worldwide; mid-market buyouts and manager co-investments",
+      "underlyingExposure": "Global companies in diversified sectors",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.18,
+        "base": 0.09,
+        "upside": 0.16
+      },
+      "scenarioAnnualPnL": {
+        "downside": -90000,
+        "base": 45000,
+        "upside": 80000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 10,
+        "shareOfAssetClass": 33.33
+      },
+      "dueDiligence": {
+        "source": "https://www.schroders.com/en-lu/lu/professional/funds-and-strategies/schroders-capital-semi-liquid-global-private-equity/",
+        "sourceType": "Manager fund page; 2026 EUR C-class KID also identified",
+        "shareClassStatus": "Verified class identity: C Acc EUR, LU2487012853. KID available. Specific all-in charges and redemption terms not transcribed or priced.",
+        "fees": "Full 2026 KID / class costs require direct reading; no verified all-in fee in model",
+        "availability": "Evergreen fund exists; order acceptance, suitability and quotation not checked",
+        "holdingsStatus": "Diversified buyout/co-investment programme; constituent-level weights not independently extracted",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "PE02",
+      "assetClass": "Private Equity",
+      "sleeve": "Secondaries",
+      "fund": "Hamilton Lane Global Private Secondary Fund",
+      "manager": "Hamilton Lane",
+      "target": 250000,
+      "weight": 5,
+      "structure": "Evergreen",
+      "access": "Subscription",
+      "currency": "EUR",
+      "reference": "LU3121017423",
+      "geography": "Developed markets / North America tilt",
+      "wave": "2027",
+      "status": "I EUR class identified; distribution to verify",
+      "deploymentDescription": "Previously established private equity funds and portfolios bought in secondary transactions",
+      "underlyingExposure": "Seasoned buyout fund portfolios / existing assets",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.18,
+        "base": 0.09,
+        "upside": 0.16
+      },
+      "scenarioAnnualPnL": {
+        "downside": -45000,
+        "base": 22500,
+        "upside": 40000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 5,
+        "shareOfAssetClass": 16.67
+      },
+      "dueDiligence": {
+        "source": "https://explore.hamiltonlane.com/evergreen-products/hong-kong",
+        "sourceType": "Manager product and Class I EUR reference",
+        "shareClassStatus": "Class I-EUR LU3121017423 publicly identified; jurisdiction-specific access to verify",
+        "fees": "Class-specific KID and all-in expenses unavailable in present audit",
+        "availability": "Evergreen; class eligibility/subscription and liquidity restrictions unverified",
+        "holdingsStatus": "Secondary private equity exposure by mandate; specific underlying NAV/geography not independently verified",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "PE03",
+      "assetClass": "Private Equity",
+      "sleeve": "Asia / EM Growth & Buyout",
+      "fund": "Creador VI",
+      "manager": "Creador",
+      "target": 375000,
+      "weight": 7.5,
+      "structure": "Closed-end",
+      "access": "Indicative secondary",
+      "currency": "USD",
+      "reference": "Not applicable",
+      "geography": "South and Southeast Asia",
+      "wave": "2028",
+      "status": "Closed vintage; no executable secondary quote",
+      "deploymentDescription": "Privately owned mid-market businesses in South and Southeast Asia",
+      "underlyingExposure": "India and Southeast Asia · consumer / services / healthcare",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.18,
+        "base": 0.09,
+        "upside": 0.16
+      },
+      "scenarioAnnualPnL": {
+        "downside": -67500,
+        "base": 33750,
+        "upside": 60000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 7.5,
+        "shareOfAssetClass": 25.0
+      },
+      "dueDiligence": {
+        "source": "https://creador.com/malaysias-creador-to-seek-up-to-800m-for-next-flagship/",
+        "sourceType": "Manager strategy / vintage documentation; Fund VI closing reported separately",
+        "shareClassStatus": "Private LP interest; no ISIN expected or provided",
+        "fees": "Manager fee/carry and secondary transfer costs nonpublic",
+        "availability": "Closed vintage: secondary transfer would require specific seller, quote and GP consent — none verified",
+        "holdingsStatus": "South and Southeast Asia; actual investee weights unavailable",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "PE04",
+      "assetClass": "Private Equity",
+      "sleeve": "Consumer / Buyout",
+      "fund": "L Catterton Europe V",
+      "manager": "L Catterton",
+      "target": 375000,
+      "weight": 7.5,
+      "structure": "Closed-end",
+      "access": "Indicative secondary",
+      "currency": "EUR",
+      "reference": "Not applicable",
+      "geography": "Europe",
+      "wave": "2028",
+      "status": "Closed vintage; no executable secondary quote",
+      "deploymentDescription": "European consumer businesses: brands, consumer products, services and retail",
+      "underlyingExposure": "Europe · consumer & brands",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.18,
+        "base": 0.09,
+        "upside": 0.16
+      },
+      "scenarioAnnualPnL": {
+        "downside": -67500,
+        "base": 33750,
+        "upside": 60000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 7.5,
+        "shareOfAssetClass": 25.0
+      },
+      "dueDiligence": {
+        "source": "https://www.lcatterton.com/Press-LC-raises-11-billion-for-global-consumer-investments.html",
+        "sourceType": "Official 28 May 2025 final-close announcement",
+        "shareClassStatus": "Private LP interest; no retail ISIN asserted",
+        "fees": "LP terms, carry, management fee and transaction costs not public",
+        "availability": "Final close in 2025; a particular secondary lot has not been found or priced",
+        "holdingsStatus": "European consumer strategy mandate; company allocation not independently verified",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "VC01",
+      "assetClass": "Venture Capital",
+      "sleeve": "Late-stage VC / Growth",
+      "fund": "Hamilton Lane Global Venture Capital and Growth Fund",
+      "manager": "Hamilton Lane",
+      "target": 600000,
+      "weight": 12,
+      "structure": "Evergreen",
+      "access": "Subscription",
+      "currency": "EUR / USD class TBD",
+      "reference": "To verify",
+      "geography": "Global",
+      "wave": "2027",
+      "status": "Verify share class",
+      "deploymentDescription": "Venture and growth-stage privately held companies through primary, co-investment and secondary exposure",
+      "underlyingExposure": "Global · venture-backed technology and growth businesses",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.35,
+        "base": 0.12,
+        "upside": 0.24
+      },
+      "scenarioAnnualPnL": {
+        "downside": -210000,
+        "base": 72000,
+        "upside": 144000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 12,
+        "shareOfAssetClass": 60.0
+      },
+      "dueDiligence": {
+        "source": "https://www.hamiltonlane.com/en-us/news/global-venture-growth-fund-launch",
+        "sourceType": "Official launch 1 October 2025",
+        "shareClassStatus": "Exact EUR share class not verified; do not infer ISIN",
+        "fees": "Specific all-in EUR class charges not independently verified",
+        "availability": "Evergreen strategy exists; country/class subscription and eligibility unconfirmed",
+        "holdingsStatus": "Venture and growth mixture; 100% late-stage classification is an internal sleeve assignment, not verified look-through",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "VC02",
+      "assetClass": "Venture Capital",
+      "sleeve": "Early-stage Europe / Israel",
+      "fund": "Accel — 2026 Europe & Israel Early-Stage Strategy (legal fund name TBD)",
+      "manager": "Accel",
+      "target": 250000,
+      "weight": 5,
+      "structure": "Closed-end",
+      "access": "Primary / secondary subject to availability",
+      "currency": "USD",
+      "reference": "Not applicable",
+      "geography": "Europe / Israel",
+      "wave": "2028",
+      "status": "2026 programme verified; legal LP vehicle unverified",
+      "deploymentDescription": "Young technology companies in Europe and Israel",
+      "underlyingExposure": "Europe and Israel · early-stage",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.35,
+        "base": 0.12,
+        "upside": 0.24
+      },
+      "scenarioAnnualPnL": {
+        "downside": -87500,
+        "base": 30000,
+        "upside": 60000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 5,
+        "shareOfAssetClass": 25.0
+      },
+      "dueDiligence": {
+        "source": "https://www.accel.com/news/our-enduring-commitment-to-investing-at-the-earliest-stages",
+        "sourceType": "Official 11 Aug 2026 announcement: $3.5bn across four vehicles covering US, Europe, Israel and India",
+        "shareClassStatus": "Exact Europe/Israel legal LP vehicle/fund number not verified",
+        "fees": "Limited partnership terms not public",
+        "availability": "2026 fundraising announced; allocation, current admission and minimum cheque unknown",
+        "holdingsStatus": "Early stage; no verified investee list for this specific 2026 vehicle",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "VC03",
+      "assetClass": "Venture Capital",
+      "sleeve": "Early VC / Series A-B Europe",
+      "fund": "Dawn Capital V",
+      "manager": "Dawn Capital",
+      "target": 150000,
+      "weight": 3,
+      "structure": "Closed-end",
+      "access": "Indicative secondary",
+      "currency": "USD",
+      "reference": "Not applicable",
+      "geography": "Europe",
+      "wave": "2029",
+      "status": "Closed vintage; no executable secondary quote",
+      "deploymentDescription": "European B2B software startups and scale-ups",
+      "underlyingExposure": "Europe · business software / Series A–B",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.35,
+        "base": 0.12,
+        "upside": 0.24
+      },
+      "scenarioAnnualPnL": {
+        "downside": -52500,
+        "base": 18000,
+        "upside": 36000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 3,
+        "shareOfAssetClass": 15.0
+      },
+      "dueDiligence": {
+        "source": "https://www.dawncapital.com/content-hub/dawn-raises-700m-to-invest-in-the-next-generation-ofeuropean-b2b-software-winners",
+        "sourceType": "Official 2023 Dawn V $620m closing",
+        "shareClassStatus": "Private LP interest; fund identification confirmed",
+        "fees": "Private LP fee/carry and secondary pricing unavailable",
+        "availability": "2023 vintage: only hypothetical secondary transaction, no live lot identified",
+        "holdingsStatus": "European B2B software; individual companies and weights unavailable",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "PC01",
+      "assetClass": "Private Credit",
+      "sleeve": "Senior secured direct lending",
+      "fund": "Ares European Strategic Income ELTIF Fund",
+      "manager": "Ares Management",
+      "target": 700000,
+      "weight": 14,
+      "structure": "Evergreen ELTIF",
+      "access": "Subscription",
+      "currency": "EUR",
+      "reference": "LU3091050016",
+      "geography": "Europe",
+      "wave": "2027",
+      "status": "Italian KID found; EUR class terms to verify",
+      "deploymentDescription": "Loans to European mid-sized privately owned companies",
+      "underlyingExposure": "Europe · private corporate lending",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.12,
+        "base": 0.07,
+        "upside": 0.11
+      },
+      "scenarioAnnualPnL": {
+        "downside": -84000,
+        "base": 49000,
+        "upside": 77000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 14,
+        "shareOfAssetClass": 70.0
+      },
+      "dueDiligence": {
+        "source": "https://www.ares.com/our-strategies/ares-european-strategic-income-fund-eltif",
+        "sourceType": "Official fund strategy; Italian-language class KID LU3091050016 found",
+        "shareClassStatus": "LU3091050016 KID exists in Italian; label and class fee terms must be confirmed directly",
+        "fees": "Fund cost and incentives: refer to current KID; numerical all-in cost not established",
+        "availability": "ELTIF exists; exact class eligibility and execution quotation not confirmed",
+        "holdingsStatus": "Primarily European first-lien senior secured corporate lending by mandate; actual loan-level mix not verified",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "PC02",
+      "assetClass": "Private Credit",
+      "sleeve": "Special Situations",
+      "fund": "Banor Alternative Assets Special Situations II",
+      "manager": "Banor Alternative Assets",
+      "target": 300000,
+      "weight": 6,
+      "structure": "Closed-end RAIF",
+      "access": "Indicative secondary",
+      "currency": "EUR",
+      "reference": "Not applicable",
+      "geography": "Europe",
+      "wave": "2028",
+      "status": "Closed vintage; indicative secondary only",
+      "deploymentDescription": "Real-estate-backed credit special situations (senior and subordinated financing), not generic diversified corporate distressed debt",
+      "underlyingExposure": "European real-estate-backed credit / restructuring risk",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.12,
+        "base": 0.07,
+        "upside": 0.11
+      },
+      "scenarioAnnualPnL": {
+        "downside": -36000,
+        "base": 21000,
+        "upside": 33000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 6,
+        "shareOfAssetClass": 30.0
+      },
+      "dueDiligence": {
+        "source": "https://www.banorcapital.com/en/banor-senior-debt/",
+        "sourceType": "Official Banor Special Situations I & II description; BSS II final close Mar 2024",
+        "shareClassStatus": "Luxembourg closed-ended vehicle / private LP or RAIF; actual LP interest unconfirmed",
+        "fees": "LP terms, fees and secondary purchase economics unavailable",
+        "availability": "Final closed in Mar 2024; no secondary seller, terms, price or consent verified",
+        "holdingsStatus": "IMPORTANT: Banor describes BSS II as real-estate-backed credit special situations; not purely generic corporate credit. Overlap with Rossi real estate exposures.",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "INF01",
+      "assetClass": "Infrastructure",
+      "sleeve": "Core / Core+",
+      "fund": "Ardian Access Infrastructure ELTIF",
+      "manager": "Ardian",
+      "target": 450000,
+      "weight": 9,
+      "structure": "Evergreen ELTIF",
+      "access": "Subscription",
+      "currency": "EUR",
+      "reference": "To verify",
+      "geography": "Global / Europe focus to verify",
+      "wave": "2027",
+      "status": "Verify share class",
+      "deploymentDescription": "Private essential infrastructure businesses and platforms",
+      "underlyingExposure": "Infrastructure · sector mix requires fund look-through",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.15,
+        "base": 0.07,
+        "upside": 0.12
+      },
+      "scenarioAnnualPnL": {
+        "downside": -67500,
+        "base": 31500,
+        "upside": 54000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 9,
+        "shareOfAssetClass": 60.0
+      },
+      "dueDiligence": {
+        "source": "https://www.ardian.com/news-insights/press-releases/ardian-launches-ardian-access-infrastructure-eltif",
+        "sourceType": "Ardian official ELTIF launch announcement",
+        "shareClassStatus": "Specific share class and ISIN unverified",
+        "fees": "No current class-level all-in fee or KID established",
+        "availability": "Launch confirmed; country-specific distribution, minimum and subscription require confirmation",
+        "holdingsStatus": "Energy, transport, digital infrastructure are Ardian platform sectors; exact ELTIF company-level holdings not established",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "INF02",
+      "assetClass": "Infrastructure",
+      "sleeve": "Digital infrastructure",
+      "fund": "DigitalBridge Partners III",
+      "manager": "DigitalBridge",
+      "target": 300000,
+      "weight": 6,
+      "structure": "Closed-end",
+      "access": "Indicative secondary",
+      "currency": "USD",
+      "reference": "Not applicable",
+      "geography": "Global / US tilt",
+      "wave": "2028",
+      "status": "Closed vintage; no executable secondary quote",
+      "deploymentDescription": "Data centres, telecom towers, fibre networks and other digital infrastructure",
+      "underlyingExposure": "Digital infrastructure · high US / AI sensitivity",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.15,
+        "base": 0.07,
+        "upside": 0.12
+      },
+      "scenarioAnnualPnL": {
+        "downside": -45000,
+        "base": 21000,
+        "upside": 36000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 6,
+        "shareOfAssetClass": 40.0
+      },
+      "dueDiligence": {
+        "source": "https://ir.digitalbridge.com/news-releases/news-release-details/digitalbridge-announces-total-commitments-117-billion-fund-and/",
+        "sourceType": "Official DBP III final-close announcement 2025",
+        "shareClassStatus": "Closed-end institutional LP interest; no tradable public ISIN",
+        "fees": "Fund/secondary fees, carry, secondary discount and remaining unfunded amount unavailable",
+        "availability": "Closed in 2025; secondary interest is hypothetical, none available/quoted",
+        "holdingsStatus": "Data centres, fibre, towers and other digital infrastructure; specific asset ownership and weights not established",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "HF01",
+      "assetClass": "Hedge Funds",
+      "sleeve": "Macro / CTA",
+      "fund": "Man AHL Trend Alternative",
+      "manager": "Man Group",
+      "target": 450000,
+      "weight": 9,
+      "structure": "UCITS",
+      "access": "Subscription",
+      "currency": "EUR hedged",
+      "reference": "LU0428380124",
+      "geography": "Global liquid derivatives",
+      "wave": "2027",
+      "status": "IN H EUR class confirmed; order not executed",
+      "deploymentDescription": "Liquid futures positions across financial markets, determined by systematic trend signals",
+      "underlyingExposure": "Global macro trends · currencies / rates / equities / commodities",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.1,
+        "base": 0.05,
+        "upside": 0.1
+      },
+      "scenarioAnnualPnL": {
+        "downside": -45000,
+        "base": 22500,
+        "upside": 45000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 9,
+        "shareOfAssetClass": 60.0
+      },
+      "dueDiligence": {
+        "source": "https://www.man.com/document?doc-type=TAR&instrument=rs9786&locale=en",
+        "sourceType": "Official Man Trend Alternative factsheet dated 30 Oct 2026",
+        "shareClassStatus": "IN H EUR Acc — LU0428380124 confirmed",
+        "fees": "Published Oct 2026: 1.72% ongoing charges; 20% performance fee; management fee 1.50% (management fee is included in ongoing charges, not additive)",
+        "availability": "Published minimum subscription EUR100,000; no actual execution order or subscription confirmation",
+        "holdingsStatus": "Global managed-futures exposure; strategy not fixed country/sector equity holdings",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    },
+    {
+      "id": "HF02",
+      "assetClass": "Hedge Funds",
+      "sleeve": "Relative Value / Corporate Arbitrage",
+      "fund": "AQR Corporate Arbitrage UCITS Fund",
+      "manager": "AQR Capital Management",
+      "target": 300000,
+      "weight": 6,
+      "structure": "UCITS",
+      "access": "Subscription",
+      "currency": "EUR",
+      "reference": "LU2319525940",
+      "geography": "Global",
+      "wave": "2027",
+      "status": "Confirm class",
+      "deploymentDescription": "Liquid corporate arbitrage and event-driven positions, such as merger situations",
+      "underlyingExposure": "Global · relative value / corporate events",
+      "investmentStatus": "PROPOSED_NOT_EXECUTED",
+      "actualCommitment": 0,
+      "actualPaidIn": 0,
+      "actualNAV": null,
+      "scenarioAnnualRates": {
+        "downside": -0.1,
+        "base": 0.05,
+        "upside": 0.1
+      },
+      "scenarioAnnualPnL": {
+        "downside": -30000,
+        "base": 15000,
+        "upside": 30000
+      },
+      "modelContribution": {
+        "shareOfPrivateBudget": 6,
+        "shareOfAssetClass": 40.0
+      },
+      "dueDiligence": {
+        "source": "https://ucits.aqr.com/MyAQR/My-Subscriptions",
+        "sourceType": "AQR UCITS published ISIN list",
+        "shareClassStatus": "LU2319525940 fund/class identification publicly listed; current class KID still required",
+        "fees": "Current class-level OCF and performance fee unverified",
+        "availability": "UCITS product exists; class subscription terms and execution unconfirmed",
+        "holdingsStatus": "Corporate / event arbitrage; no permanently defined issuer geography",
+        "assessmentDate": "2026-12-09",
+        "actualSecondaryQuoteAvailable": null,
+        "lookthroughPrecision": "Mandate only — no verified issuer-level fund holdings"
+      },
+      "valuationMethod": "Model target only; no real purchase, paid-in, verified NAV, or realised gain",
+      "projectedIncome": null,
+      "netIRR": null,
+      "actualGain": null
+    }
+  ],
+  "scenarioAnalysis": {
+    "horizon": "ONE_YEAR_FULLY_DEPLOYED",
+    "model": "Flat one-year arithmetic change to the complete €5m model budget if hypothetically fully invested on day one. Rates are illustrative stress inputs (including no separately modelled fees). They are not sourced fund performance, return forecasts, cash interest, income yields or net fund IRRs. Excludes FX, tax, subscription and timing effects.",
+    "currency": "EUR",
+    "assumedAnnualRatesByClass": {
+      "Private Equity": {
+        "downside": -0.18,
+        "base": 0.09,
+        "upside": 0.16
+      },
+      "Venture Capital": {
+        "downside": -0.35,
+        "base": 0.12,
+        "upside": 0.24
+      },
+      "Private Credit": {
+        "downside": -0.12,
+        "base": 0.07,
+        "upside": 0.11
+      },
+      "Infrastructure": {
+        "downside": -0.15,
+        "base": 0.07,
+        "upside": 0.12
+      },
+      "Hedge Funds": {
+        "downside": -0.1,
+        "base": 0.05,
+        "upside": 0.1
+      }
+    },
+    "results": {
+      "downside": {
+        "annualPL": -927500,
+        "portfolioReturn": -0.1855
+      },
+      "base": {
+        "annualPL": 415000,
+        "portfolioReturn": 0.083
+      },
+      "upside": {
+        "annualPL": 755000,
+        "portfolioReturn": 0.151
+      }
+    }
+  },
+  "capitalPresentation": {
+    "committedToFunds": 0,
+    "paidIntoFunds": 0,
+    "modelAllocated": 5000000,
+    "currentFundNAV": null,
+    "modelAllocationIsNotPaidIn": true,
+    "closedFundSecondaryLotsConfirmed": 0,
+    "cashReservedOutsideFunds": 5000000,
+    "verifiedSubscriptions": 0,
+    "fundsWithVerifiedSecondaryOffer": 0,
+    "privateFundCurrentNAV": null,
+    "scenarioPnLIsNotForecast": true
+  },
+  "dueDiligenceSummary": {
+    "totalPositions": 13,
+    "targetAllocated": 5000000,
+    "actualAmountSubscribed": 0,
+    "actualPaidIn": 0,
+    "closedVintageAccess": "Five closed-fund vintage budget lines may require individually negotiated secondary LP transfers; none verified or priced.",
+    "costs": "Full comparable fee stack and cash flow modeling require official KIDs, LPAs and actual share-class/execution terms.",
+    "exposure": "Fund mandates were researched; no verified company-level look-through or real geo-weight table exists for the complete private portfolio.",
+    "income": "Private equity and VC generally do not provide coupon-like interest. Return sensitivities are not distributions or realised gains.",
+    "sourcesAsOf": "2026-12-09"
+  }
 }
