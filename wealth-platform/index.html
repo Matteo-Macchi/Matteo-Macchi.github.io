@@ -1548,6 +1548,312 @@ tfoot th,tfoot td {
   line-height:1.8
 }
 .alt-accounting-body ul { margin:0; padding-left:19px }
+.pm-dashboard { display:grid; gap:24px }
+.pm-hero {
+  display:grid;
+  grid-template-columns:minmax(0,1.5fr) minmax(260px,.5fr);
+  border:1px solid var(--line);
+  background:linear-gradient(135deg,#152530 0%,#111d26 70%);
+  min-height:230px
+}
+.pm-hero-copy { padding:38px 40px }
+.pm-hero-copy h2 {
+  max-width:820px;
+  margin:9px 0 14px;
+  font-size:clamp(2.15rem,4vw,3.7rem)
+}
+.pm-hero-copy>p:last-child {
+  max-width:780px;
+  color:#a8b8c4;
+  font-size:1rem;
+  line-height:1.75
+}
+.pm-hero-status {
+  border-left:1px solid var(--line);
+  padding:34px 30px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:28px
+}
+.pm-stage {
+  align-self:flex-start;
+  border:1px solid #577084;
+  color:#c4d5e1;
+  padding:8px 11px;
+  font-size:.75rem;
+  letter-spacing:.1em;
+  text-transform:uppercase
+}
+.pm-hero-status span,.pm-kpi span,.pm-stat span,.pm-readiness-row span {
+  display:block;
+  color:#93a8b7;
+  font-size:.875rem
+}
+.pm-hero-status strong {
+  display:block;
+  font-family:var(--serif);
+  font-size:2.4rem;
+  font-weight:400;
+  margin:7px 0
+}
+.pm-hero-status small { color:#8298a8; font-size:.78rem; line-height:1.55 }
+.pm-status-note {
+  display:grid;
+  grid-template-columns:auto 1fr;
+  gap:13px;
+  align-items:start;
+  padding:18px 21px;
+  border:1px solid #405667;
+  background:#15242f
+}
+.pm-status-note i {
+  width:9px;
+  height:9px;
+  margin-top:6px;
+  border-radius:50%;
+  background:#d5b36a
+}
+.pm-status-note strong { display:block; font-size:.95rem; margin-bottom:4px }
+.pm-status-note p { color:#94a7b5; font-size:.84rem; line-height:1.65 }
+.pm-kpis {
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  border:1px solid var(--line);
+  background:var(--line);
+  gap:1px
+}
+.pm-kpi {
+  min-width:0;
+  background:#111d26;
+  padding:22px 20px
+}
+.pm-kpi strong {
+  display:block;
+  font-family:var(--serif);
+  font-size:1.85rem;
+  font-weight:400;
+  margin:9px 0 6px;
+  white-space:nowrap
+}
+.pm-kpi small { color:#8298a8; font-size:.78rem; line-height:1.5 }
+.pm-grid-2 {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px
+}
+.pm-grid-2>.panel { margin:0 }
+.pm-panel-head {
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:22px;
+  margin-bottom:25px
+}
+.pm-panel-head h2 { margin-top:8px }
+.pm-panel-head>p {
+  max-width:420px;
+  text-align:right;
+  color:#91a5b4;
+  font-size:.82rem;
+  line-height:1.65
+}
+.pm-block+.pm-block {
+  border-top:1px solid var(--line);
+  margin-top:26px;
+  padding-top:24px
+}
+.pm-block h3 {
+  font-family:var(--sans);
+  font-size:.9rem;
+  font-weight:600;
+  margin-bottom:16px
+}
+.pm-wave-row {
+  display:grid;
+  grid-template-columns:56px minmax(0,1fr) 94px 48px;
+  align-items:center;
+  gap:13px;
+  padding:10px 0;
+  font-size:.84rem
+}
+.pm-wave-row strong,.pm-wave-row em { text-align:right; font-style:normal }
+.pm-track {
+  height:9px;
+  background:#283946;
+  overflow:hidden
+}
+.pm-track i { display:block; height:100%; background:#9eb9ce }
+.pm-compact-bars { display:grid; gap:15px }
+.pm-compact-row>div:first-child {
+  display:flex;
+  justify-content:space-between;
+  gap:18px;
+  margin-bottom:7px;
+  font-size:.83rem
+}
+.pm-compact-row small { color:#8399a9 }
+.pm-exposure-grid {
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:28px
+}
+.pm-exposure-side {
+  border-left:1px solid var(--line);
+  padding-left:28px
+}
+.pm-manager-list { display:grid }
+.pm-manager-row {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:16px;
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+  font-size:.84rem
+}
+.pm-manager-row:last-child { border-bottom:0 }
+.pm-manager-row span { color:#b7c5cf }
+.pm-manager-row small { display:block; color:#8197a7; margin-top:3px }
+.pm-manager-row strong { text-align:right }
+.pm-readiness {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(280px,.7fr);
+  gap:28px;
+  align-items:start
+}
+.pm-readiness-bar {
+  display:flex;
+  height:12px;
+  overflow:hidden;
+  background:#283946;
+  margin-bottom:18px
+}
+.pm-readiness-bar i:nth-child(1) { background:#80a996 }
+.pm-readiness-bar i:nth-child(2) { background:#c2a76a }
+.pm-readiness-bar i:nth-child(3) { background:#8b8c9e }
+.pm-readiness-list { display:grid; gap:12px }
+.pm-readiness-row {
+  display:grid;
+  grid-template-columns:11px minmax(0,1fr) auto;
+  align-items:start;
+  gap:12px
+}
+.pm-readiness-row i { width:8px; height:8px; margin-top:6px; border-radius:50% }
+.pm-readiness-row:nth-child(1) i { background:#80a996 }
+.pm-readiness-row:nth-child(2) i { background:#c2a76a }
+.pm-readiness-row:nth-child(3) i { background:#8b8c9e }
+.pm-readiness-row span { color:#b9c7d0 }
+.pm-readiness-row small { display:block; color:#8399a9; margin-top:3px }
+.pm-readiness-row strong { white-space:nowrap; text-align:right }
+.pm-next-actions {
+  border-left:1px solid var(--line);
+  padding-left:28px
+}
+.pm-next-actions h3 { font-family:var(--sans); font-size:.9rem; margin-bottom:13px }
+.pm-next-actions ol { list-style:none; counter-reset:steps; margin:0; padding:0 }
+.pm-next-actions li {
+  counter-increment:steps;
+  display:grid;
+  grid-template-columns:28px 1fr;
+  gap:11px;
+  padding:10px 0;
+  color:#aebdc8;
+  font-size:.82rem;
+  line-height:1.55
+}
+.pm-next-actions li:before {
+  content:counter(steps,decimal-leading-zero);
+  color:#79a9cb;
+  font-size:.72rem;
+  padding-top:2px
+}
+.pm-table { min-width:1180px }
+.pm-table .pm-group th {
+  background:#1a2a35;
+  color:#d0dae1;
+  padding:13px 14px;
+  font-size:.78rem;
+  letter-spacing:.04em
+}
+.pm-table .pm-group th strong { float:right; font-size:.78rem }
+.pm-table td { vertical-align:middle }
+.pm-table .pm-fund { min-width:265px }
+.pm-table .pm-strategy { min-width:230px }
+.pm-table .pm-route { min-width:190px }
+.pm-table .pm-status-cell { min-width:205px }
+.pm-state {
+  display:inline-block;
+  border:1px solid #536a7a;
+  padding:5px 8px;
+  color:#bdd0dc;
+  font-size:.68rem;
+  line-height:1.35;
+  text-transform:uppercase;
+  letter-spacing:.05em
+}
+.pm-state.identified { border-color:#577d6d; color:#afd1c0 }
+.pm-state.review { border-color:#7a6d4f; color:#d3bf87 }
+.pm-state.secondary { border-color:#646579; color:#bfc0d2 }
+.pm-detail-row td { padding:0 14px 13px!important; background:#101b23 }
+.pm-row-detail { border-top:1px dashed #344854 }
+.pm-row-detail summary {
+  cursor:pointer;
+  color:#91abc0;
+  padding:10px 0 0;
+  font-size:.76rem
+}
+.pm-detail-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px;
+  padding:14px 0 5px
+}
+.pm-detail-grid div { min-width:0 }
+.pm-detail-grid span {
+  display:block;
+  color:#8399a9;
+  font-size:.7rem;
+  text-transform:uppercase;
+  letter-spacing:.06em;
+  margin-bottom:5px
+}
+.pm-detail-grid p,.pm-detail-grid a {
+  color:#b7c5cf;
+  font-size:.76rem;
+  line-height:1.55;
+  overflow-wrap:anywhere
+}
+.pm-detail-grid a { color:#9bc9ea }
+.pm-scenario-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  border:1px solid var(--line);
+  margin-top:18px
+}
+.pm-scenario {
+  padding:21px 22px;
+  border-right:1px solid var(--line)
+}
+.pm-scenario:last-child { border-right:0 }
+.pm-scenario span { color:#8fa3b2; font-size:.82rem }
+.pm-scenario strong {
+  display:block;
+  font-family:var(--serif);
+  font-size:1.8rem;
+  font-weight:400;
+  margin:8px 0 4px
+}
+.pm-scenario small { color:#8197a7; font-size:.76rem }
+.pm-reporting-grid {
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  border:1px solid var(--line);
+  margin-top:16px
+}
+.pm-stat { padding:17px 16px; border-right:1px solid var(--line) }
+.pm-stat:last-child { border-right:0 }
+.pm-stat strong { display:block; margin-top:7px; font-size:1rem }
+.pm-stat small { display:block; color:#8197a7; margin-top:3px; font-size:.73rem }
 dl {
   margin:22px 0 0
 }
@@ -2701,6 +3007,12 @@ dl>div+div {
 .tax-action strong { display:block; margin-bottom:5px; font-size:.82rem }
 .tax-action p { color:var(--muted); font-size:.72rem }
 @media(max-width:1100px) {
+  .pm-kpis { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .pm-grid-2 { grid-template-columns:1fr }
+  .pm-detail-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .pm-reporting-grid { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .pm-stat:nth-child(3) { border-right:0 }
+  .pm-stat:nth-child(-n+3) { border-bottom:1px solid var(--line) }
   .alt-kpis { grid-template-columns:repeat(2,minmax(0,1fr)) }
   .alt-kpis>div:nth-child(2) { border-right:0 }
   .alt-kpis>div:nth-child(-n+2) { border-bottom:1px solid var(--line) }
@@ -2713,6 +3025,27 @@ dl>div+div {
   .tax-regime-card>p { min-height:90px }
 }
 @media(max-width:760px) {
+  .pm-hero { grid-template-columns:1fr }
+  .pm-hero-copy { padding:27px 22px }
+  .pm-hero-copy h2 { font-size:2.6rem }
+  .pm-hero-status { border-left:0; border-top:1px solid var(--line); padding:24px 22px }
+  .pm-kpis { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .pm-kpi { padding:18px 16px }
+  .pm-kpi strong { font-size:1.55rem }
+  .pm-panel-head { align-items:flex-start; flex-direction:column }
+  .pm-panel-head>p { text-align:left }
+  .pm-wave-row { grid-template-columns:42px minmax(0,1fr) 78px; gap:10px }
+  .pm-wave-row em { display:none }
+  .pm-exposure-grid,.pm-readiness { grid-template-columns:1fr }
+  .pm-exposure-side,.pm-next-actions { border-left:0; border-top:1px solid var(--line); padding-left:0; padding-top:23px }
+  .pm-detail-grid { grid-template-columns:1fr }
+  .pm-scenario-grid { grid-template-columns:1fr }
+  .pm-scenario { border-right:0; border-bottom:1px solid var(--line) }
+  .pm-scenario:last-child { border-bottom:0 }
+  .pm-reporting-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .pm-stat,.pm-stat:nth-child(3) { border-right:1px solid var(--line); border-bottom:1px solid var(--line) }
+  .pm-stat:nth-child(2n) { border-right:0 }
+  .pm-stat:nth-last-child(-n+2) { border-bottom:0 }
   .alt-status-banner,.alt-table-head { align-items:flex-start; flex-direction:column }
   .alt-table-head p { text-align:left }
   .alt-kpis { grid-template-columns:1fr }
@@ -3210,57 +3543,106 @@ function investments(c, related) {
 
 function alternatives(c, related) {
   const model = dataset.alternativesModel;
-  if (!model || model.clientId !== c.id) return `<div class="section-intro"><p class="eyebrow">BEYOND PUBLIC MARKETS</p><h2>Alternative investments</h2><p>Longer-term capital, considered alongside liquidity and concentration.</p></div>${empty('The Alternatives model file has not been published yet.')}`;
+  if (!model || model.clientId !== c.id) return `<div class="section-intro"><p class="eyebrow">PRIVATE MARKETS</p><h2>Private markets portfolio</h2><p>Long-term capital, implementation pacing and fund reporting.</p></div>${empty('The private-markets model file has not been published yet.')}`;
   const actual = model.actual || {};
   const investments = Array.isArray(model.investments) ? model.investments : [];
+  const modelBudget = Number(model.modelBudget || 0);
+  const targetAllocated = investments.reduce((sum,row)=>sum+Number(row.target||0),0);
   const actualNav = optionalNumber(actual.nav);
   const actualCommitment = optionalNumber(actual.commitment) || 0;
   const capitalCalled = optionalNumber(actual.capitalCalled) || 0;
+  const distributions = optionalNumber(actual.distributions) || 0;
   const executedCount = investments.filter(row=>/executed/i.test(String(row.investmentStatus||''))&&!/not.executed/i.test(String(row.investmentStatus||''))).length;
-  const amountBars = items => `<div class="bars">${items.map(item=>`<div class="bar-row"><div><span><i style="background:${colourFor(item.label)}"></i>${e(item.label)}</span><strong>${percent(item.weight)}</strong></div><div class="bar-track"><span style="width:${Math.max(0,Math.min(100,item.weight))}%;background:${colourFor(item.label)}"></span></div></div>`).join('')}</div>`;
-  const waveRows = (model.deploymentWaves||[]).map(row=>`<div class="alt-wave-row"><span>${e(row.year)}</span><div class="alt-wave-track"><i style="width:${Number(row.weight)}%"></i></div><strong>${money(row.amount,c.currency,true)}</strong></div>`).join('');
+  const reviewDate = model._meta?.reviewDate || '';
   const classTargets = model.assetClassTargets || [];
   const geoTargets = model.geographicMandates || [];
   const structures = model.structureMix || [];
+  const waves = model.deploymentWaves || [];
+  const privateVehicleAmount = investments.filter(row=>row.assetClass!=='Hedge Funds').reduce((sum,row)=>sum+Number(row.target||0),0);
+  const liquidAlternativeAmount = targetAllocated-privateVehicleAmount;
+
+  const compactBars = items => `<div class="pm-compact-bars">${items.map(item=>`<div class="pm-compact-row"><div><span>${e(item.label)}</span><strong>${percent(item.weight)} <small>· ${money(item.amount,c.currency,true)}</small></strong></div><div class="pm-track"><i style="width:${Math.max(0,Math.min(100,Number(item.weight)||0))}%;background:${colourFor(item.label)}"></i></div></div>`).join('')}</div>`;
+  const waveRows = waves.map(row=>`<div class="pm-wave-row"><span>${e(row.year)}</span><div class="pm-track"><i style="width:${Math.max(0,Math.min(100,Number(row.weight)||0))}%"></i></div><strong>${money(row.amount,c.currency,true)}</strong><em>${percent(row.weight)}</em></div>`).join('');
+
   const managerTotals = new Map();
   investments.forEach(row=>managerTotals.set(row.manager,(managerTotals.get(row.manager)||0)+Number(row.target||0)));
+  const managerRanking = [...managerTotals.entries()].sort((a,b)=>b[1]-a[1]);
+  const managerRows = managerRanking.slice(0,5).map(([manager,amount])=>`<div class="pm-manager-row"><span>${e(manager)}<small>Target manager exposure</small></span><strong>${money(amount,c.currency,true)}<small>${percent(amount/(modelBudget||1)*100)}</small></strong></div>`).join('');
+
+  const currencyTotals = new Map();
+  investments.forEach(row=>{
+    const raw=String(row.currency||'').trim();
+    const bucket=/tbd|verify/i.test(raw)?'Class currency TBD':/eur/i.test(raw)?'EUR / EUR hedged':/usd/i.test(raw)?'USD':'Other / mixed';
+    currencyTotals.set(bucket,(currencyTotals.get(bucket)||0)+Number(row.target||0));
+  });
+  const currencyTargets = [...currencyTotals].map(([label,amount])=>({label,amount,weight:amount/(modelBudget||1)*100})).sort((a,b)=>b.amount-a.amount);
+
+  const readinessFor = row => /closed vintage/i.test(String(row.status||'')) ? 'secondary' : /confirmed|identified/i.test(String(row.status||'')) ? 'identified' : 'review';
+  const readinessLabels = {
+    identified:['Product / class identified','Public product or class identified; eligibility and order still require confirmation.'],
+    review:['Access terms outstanding','Share class, eligibility, fees or legal vehicle still need completion.'],
+    secondary:['Secondary route required','Closed vintage; an executable LP interest, price and consent are not yet available.']
+  };
+  const readiness = ['identified','review','secondary'].map(key=>{
+    const rows=investments.filter(row=>readinessFor(row)===key);
+    const amount=rows.reduce((sum,row)=>sum+Number(row.target||0),0);
+    return {key,rows,amount,weight:amount/(modelBudget||1)*100};
+  });
+  const readinessBar = readiness.map(item=>`<i style="width:${item.weight}%"></i>`).join('');
+  const readinessRows = readiness.map(item=>`<div class="pm-readiness-row"><i></i><span>${e(readinessLabels[item.key][0])}<small>${e(readinessLabels[item.key][1])}</small></span><strong>${item.rows.length} lines<small>${money(item.amount,c.currency,true)} · ${percent(item.weight)}</small></strong></div>`).join('');
+
   const scenario = model.scenarioAnalysis || {};
   const scenarioResults = scenario.results || {};
-  const scenarioNames = [['downside','Downside stress'],['base','Base (illustrative)'],['upside','Upside sensitivity']];
+  const scenarioNames = [['downside','Downside stress'],['base','Planning case'],['upside','Upside sensitivity']];
   const scenarioCards = scenarioNames.map(([key,label])=>{
     const obj=scenarioResults[key]||{};
     const gain=Number(obj.annualPL);
     const pct=Number(obj.portfolioReturn);
-    const colour=key==='downside'?'#b36b55':key==='base'?'#2d715d':'#3b6998';
-    return `<div class="alt-design-stat" style="border-top:3px solid ${colour}"><span>${label}</span><strong>${Number.isFinite(gain)?`${gain>=0?'+':'−'}${money(Math.abs(gain),c.currency)}`:'—'}</strong><small>${Number.isFinite(pct)?`${pct>=0?'+':''}${(pct*100).toFixed(2)}%`:'—'} · one-year hypothetical</small></div>`;
+    return `<div class="pm-scenario"><span>${e(label)}</span><strong>${Number.isFinite(gain)?`${gain>=0?'+':'−'}${money(Math.abs(gain),c.currency)}`:'—'}</strong><small>${Number.isFinite(pct)?`${pct>=0?'+':''}${(pct*100).toFixed(1)}%`:'—'} · full-budget one-year sensitivity</small></div>`;
   }).join('');
-  const verifiedDiligenceRows = investments.map(row=>{
-    const dd=row.dueDiligence||{};
-    const safeUrl=(typeof dd.source==='string' && /^https:\/\//.test(dd.source)) ? dd.source : '';
-    const sourceLink=safeUrl?`<a href="${e(safeUrl)}" target="_blank" rel="noopener noreferrer">Manager / primary source ↗</a>`:'Primary source unavailable';
-    return `<tr><td><strong>${e(row.fund)}</strong><small>${e(row.id)} · ${e(row.manager)}</small></td>
-      <td>${e(dd.shareClassStatus||'Not verified')}</td>
-      <td>${e(dd.fees||'Not verified')}</td>
-      <td>${e(dd.availability||'Not verified')}</td>
-      <td>${e(dd.holdingsStatus||'Mandate only')}</td>
-      <td>${sourceLink}<small>${e(dd.sourceType||'')}</small></td></tr>`;
-  }).join('');
-  const largestManager = [...managerTotals.entries()].sort((a,b)=>b[1]-a[1])[0] || ['—',0];
+
+  const largestManager = managerRanking[0] || ['—',0];
   const largestLine = [...investments].sort((a,b)=>Number(b.target)-Number(a.target))[0];
-  const closedEnd = structures.find(row=>/closed-end/i.test(row.label));
-  const tableRows = investments.map(row=>`<tr><td><strong>${e(row.fund)}</strong><small>${e(row.manager)} · ${e(row.id)}</small></td><td><strong>${e(row.assetClass)}</strong><small>${e(row.sleeve)}</small></td><td>${e(row.structure)}<small>${e(row.access)}</small></td><td><strong>${e(row.underlyingExposure||row.geography)}</strong><small>${e(row.deploymentDescription||'Underlying investments to verify')}</small></td><td>${e(row.currency)}<small>${e(row.reference)}</small></td><td>${e(row.wave)}</td><td class="numeric"><strong>${money(row.target,c.currency)}</strong><small>${percent(row.weight)}</small></td><td class="numeric"><strong>${row.scenarioAnnualPnL?.base===undefined?'—':money(row.scenarioAnnualPnL.base,c.currency)}</strong><small>hypothetical · not earned</small></td><td><span class="alt-state">${e(row.status)}</span></td></tr>`).join('');
-  return `<div class="section-intro"><p class="eyebrow">BEYOND PUBLIC MARKETS</p><h2>Alternatives portfolio</h2><p>€5m allocated by fund and economic activity, with a separate illustration of potential outcomes and execution status.</p></div>
-  <div class="alt-status-banner"><div><strong>€5m assigned to proposed investments — €0 actually subscribed</strong><p>All 13 lines have named model allocations; capital remains uninvested in this case study. No subscriptions, capital calls or independent valuations have been recorded.</p></div><span>Model proposal</span></div>
-  <div class="alt-kpis"><div><span>Model budget</span><strong>${money(model.modelBudget,c.currency,true)}</strong><small>100% assigned across five sleeves</small></div><div><span>Selected lines</span><strong>${investments.length}</strong><small>${executedCount} executed · ${investments.length-executedCount} proposed</small></div><div><span>Actual commitment</span><strong>${money(actualCommitment,c.currency)}</strong><small>${capitalCalled?`${money(capitalCalled,c.currency)} called`:'No subscriptions executed'}</small></div><div><span>Actual NAV</span><strong>${actualNav===null?'—':money(actualNav,c.currency)}</strong><small>${actualNav===null?'Available after verified valuations':'Verified reporting value'}</small></div></div>
-  <div class="alt-dashboard-grid"><section class="panel">${sectionTitle('STRATEGIC ALLOCATION','Target by asset class','€5m proposed model')}${donut(classTargets.map(row=>({label:row.label,value:row.weight})),'€5m','MODEL BUDGET')}<p class="alt-chart-note">Weights are proposed targets from the Final Model sheet. They are not invested amounts or current market values.</p></section><section class="panel">${sectionTitle('IMPLEMENTATION','Deployment plan','Indicative sequencing')}<div class="alt-mini-section"><h3>Deployment wave</h3>${waveRows}</div><div class="alt-mini-section"><h3>Vehicle structure</h3>${amountBars(structures)}</div><p class="alt-chart-note">Deployment years are planning assumptions. Closed-end access remains conditional on an available primary or secondary transaction.</p></section></div>
-  <section class="panel">${sectionTitle('GEOGRAPHIC MANDATE','Indicative geographic orientation','Mandate labels · not underlying look-through')}${amountBars(geoTargets)}<p class="alt-chart-note">This view classifies each proposed line by its stated mandate. It is not a portfolio-company look-through; “Global / mixed” remains separate until manager data are available.</p><div class="alt-design-grid"><div class="alt-design-stat"><span>Largest proposed line</span><strong>${largestLine?`${e(largestLine.manager)} · ${percent(largestLine.weight)}`:'—'}</strong><small>${largestLine?money(largestLine.target,c.currency):'—'}</small></div><div class="alt-design-stat"><span>Largest manager exposure</span><strong>${e(largestManager[0])} · ${percent(largestManager[1]/model.modelBudget*100)}</strong><small>${money(largestManager[1],c.currency)}</small></div><div class="alt-design-stat"><span>Indicative closed-end access</span><strong>${closedEnd?percent(closedEnd.weight):'—'}</strong><small>${closedEnd?money(closedEnd.amount,c.currency):'—'} · execution not confirmed</small></div></div></section>
-  <details class="alt-accounting"><summary><strong>Illustrative one-year sensitivity — not a performance forecast</strong><span>Expand to test hypothetical downside / base / upside</span></summary><div class="alt-accounting-body"><div class="alt-table-head"><div><p class="eyebrow">ILLUSTRATIVE OUTCOMES</p><h2>One-year return sensitivities</h2></div><p>Not actual profit, interest, income yield, forward-looking fund forecasts or historical manager returns.</p></div><div class="alt-design-grid">${scenarioCards}</div><p class="alt-chart-note">This is a sensitivity exercise on the full €5 million being hypothetically invested from day one for twelve months. Actual closed-end funds draw capital over time, can make distributions, and are valued infrequently. It does not model fund IRR, the J-curve, transaction fees or tax. Change the assumptions in the Google Sheet's 02 Return Scenarios tab; republish data/alternatives.json for the website to reflect those changes.</p></div></details>
-  <section class="panel"><div class="alt-table-head"><div><p class="eyebrow">PROPOSED INVESTMENT LINES</p><h2>Fund selection model</h2></div><p>Target amounts only. Share class, eligibility, minimum ticket, pricing and access must be verified before execution.</p></div><div class="table-scroll" role="region" aria-label="Proposed alternatives investment lines. Scroll horizontally for all columns." tabindex="0"><table class="alt-table"><thead><tr><th>Fund / manager</th><th>Asset class / sleeve</th><th>Structure / access</th><th>Where the capital goes</th><th>Currency / reference</th><th>Wave</th><th class="numeric">Target</th><th class="numeric">Model sensitivity (1Y, not earned)</th><th>Due diligence</th></tr></thead><tbody>${tableRows}</tbody></table></div></section>
-  <section class="panel"><div class="alt-table-head"><div><p class="eyebrow">DOCUMENTED PRODUCT RESEARCH</p><h2>Fund-level verification & implementation</h2></div><p>Manager source, actual class, fee information and route to investment. This is not a list of executed transactions.</p></div>
-  <div class="table-scroll" role="region" aria-label="Fund verification: manager sources, costs and access status" tabindex="0"><table class="alt-table"><thead><tr><th>Fund / manager</th><th>Share class / exact vehicle</th><th>Costs and fee evidence</th><th>Investment access</th><th>Look-through accuracy</th><th>Source</th></tr></thead><tbody>${verifiedDiligenceRows}</tbody></table></div>
-  <p class="alt-chart-note">Five named closed vintages are not open subscriptions; no specific LP interest, seller, executed price, GP consent or remaining capital-call schedule was identified. A €5m budget does not prove €5m has reached underlying companies. Where a manager publishes no class-specific cost or company holdings, we deliberately show “not verified” rather than estimates.</p></section>
-  <details class="alt-accounting"><summary><strong>Future fund reporting metrics</strong><span>Commitment · called capital · distributions · NAV · DPI · RVPI · TVPI · XIRR</span></summary><div class="alt-accounting-body"><ul><li>Commitment and capital calls will be populated only from executed subscriptions and dated cash movements.</li><li>DPI, RVPI and TVPI apply to private-fund accounting; they will not be shown for UCITS liquid alternatives.</li><li>XIRR will remain blank until complete dated cash flows and a reliable valuation date exist.</li><li>Target allocation will remain separate from actual holdings, NAV and performance.</li></ul></div></details>
-  <p class="method-note">Source: Asset Allocation Rossi — Alternatives Final Model, Fund Reporting and Cash Flows, reviewed ${e(tableDateLabel(model._meta?.reviewDate||''))}. Reporting currency EUR. Geographic figures describe investment mandates rather than verified underlying exposures. This is a fictional model portfolio and not an execution instruction.</p>`;
+
+  const groupOrder = classTargets.map(row=>row.label);
+  const tableRows = groupOrder.map(group=>{
+    const members=investments.filter(row=>row.assetClass===group);
+    if(!members.length) return '';
+    const subtotal=members.reduce((sum,row)=>sum+Number(row.target||0),0);
+    const rows=members.map(row=>{
+      const dd=row.dueDiligence||{};
+      const state=readinessFor(row);
+      const safeUrl=typeof dd.source==='string'&&/^https:\/\//.test(dd.source)?dd.source:'';
+      return `<tr><td class="pm-fund"><strong>${e(row.fund)}</strong><small>${e(row.manager)} · ${e(row.id)}</small></td><td class="pm-strategy"><strong>${e(row.sleeve)}</strong><small>${e(row.deploymentDescription||row.underlyingExposure||'Mandate to verify')}</small></td><td class="pm-route"><strong>${e(row.structure)}</strong><small>${e(row.access)}</small></td><td class="numeric"><strong>${money(row.target,c.currency)}</strong><small>${percent(row.weight)} of model</small></td><td>${e(row.wave)}</td><td><strong>${e(row.geography)}</strong><small>${e(row.currency)}${row.reference?` · ${e(row.reference)}`:''}</small></td><td class="pm-status-cell"><span class="pm-state ${e(state)}">${e(readinessLabels[state][0])}</span><small>${e(row.status)}</small></td></tr>
+      <tr class="pm-detail-row"><td colspan="7"><details class="pm-row-detail"><summary>Open mandate, access and due-diligence notes</summary><div class="pm-detail-grid"><div><span>Underlying mandate</span><p>${e(row.underlyingExposure||dd.holdingsStatus||'Not verified')}</p></div><div><span>Vehicle / fees</span><p>${e(dd.shareClassStatus||'Exact vehicle not verified')} ${e(dd.fees||'Fee evidence not available')}</p></div><div><span>Implementation route</span><p>${e(dd.availability||'Access terms not verified')}</p></div><div><span>Primary evidence</span>${safeUrl?`<a href="${e(safeUrl)}" target="_blank" rel="noopener noreferrer">Open manager source</a>`:'<p>Primary source unavailable</p>'}<p>${e(dd.sourceType||'')}</p></div></div></details></td></tr>`;
+    }).join('');
+    return `<tr class="pm-group"><th colspan="7">${e(group)}<strong>${money(subtotal,c.currency)} · ${percent(subtotal/(modelBudget||1)*100)}</strong></th></tr>${rows}`;
+  }).join('');
+
+  const classChart = chartPanel(c.id,'private-asset-class','Target allocation by asset class',classTargets.map(row=>({label:row.label,value:row.weight})),{eyebrow:'PORTFOLIO CONSTRUCTION',note:'Target capital allocation, not current NAV. Hedge fund UCITS lines are shown as liquid alternatives within the alternatives sleeve.'});
+  const geographyChart = chartPanel(c.id,'private-geography','Geographic mandate',geoTargets.map(row=>({label:row.label,value:row.weight})),{eyebrow:'MANDATE EXPOSURE',note:'Mandate-level orientation only. It is not a verified portfolio-company look-through.'});
+
+  return `<div class="pm-dashboard">
+    <section class="pm-hero"><div class="pm-hero-copy"><p class="eyebrow">ROSSI FAMILY · PRIVATE MARKETS</p><h2>Long-term capital, structured by strategy and implementation route.</h2><p>The ${money(modelBudget,c.currency,true)} model combines ${money(privateVehicleAmount,c.currency,true)} of private-market vehicle targets with ${money(liquidAlternativeAmount,c.currency,true)} of liquid alternatives. Every amount below is kept separate from executed commitments, paid-in capital and fund NAV.</p></div><div class="pm-hero-status"><span class="pm-stage">Pre-investment model</span><div><span>Portfolio review</span><strong>${e(tableDateLabel(reviewDate))}</strong><small>${investments.length} proposed lines · ${classTargets.length} strategic sleeves</small></div></div></section>
+
+    <div class="pm-status-note"><i aria-hidden="true"></i><div><strong>Target portfolio complete; implementation has not started.</strong><p>${money(targetAllocated,c.currency,true)} is assigned across named funds, but actual commitment, paid-in capital and distributions remain ${money(0,c.currency)}; verified fund NAV is not yet available. The reserved cash is not reported as unfunded commitment until a subscription or LP interest is executed.</p></div></div>
+
+    <section class="pm-kpis" aria-label="Private markets headline metrics"><div class="pm-kpi"><span>Model budget</span><strong>${money(modelBudget,c.currency,true)}</strong><small>Portfolio construction envelope</small></div><div class="pm-kpi"><span>Target allocated</span><strong>${money(targetAllocated,c.currency,true)}</strong><small>${percent(targetAllocated/(modelBudget||1)*100)} assigned</small></div><div class="pm-kpi"><span>Actual commitment</span><strong>${money(actualCommitment,c.currency)}</strong><small>${executedCount} executed subscriptions</small></div><div class="pm-kpi"><span>Paid-in capital</span><strong>${money(capitalCalled,c.currency)}</strong><small>No dated capital calls</small></div><div class="pm-kpi"><span>Current fund NAV</span><strong>${actualNav===null?'—':money(actualNav,c.currency)}</strong><small>${actualNav===null?'Available after verified valuations':'Verified reporting value'}</small></div><div class="pm-kpi"><span>Portfolio lines</span><strong>${investments.length}</strong><small>${classTargets.length} asset-class sleeves</small></div></section>
+
+    <div class="pm-grid-2">${classChart}<section class="panel"><div class="pm-panel-head"><div><p class="eyebrow">IMPLEMENTATION PACING</p><h2>Deployment and vehicle mix</h2></div><p>Sequencing reduces vintage concentration and separates open subscriptions from conditional closed-end access.</p></div><div class="pm-block"><h3>Planned deployment waves</h3>${waveRows}</div><div class="pm-block"><h3>Vehicle structure</h3>${compactBars(structures)}</div><p class="alt-chart-note">Planning years are indicative. Closed-end lines require a real allocation or secondary transaction before they become holdings.</p></section></div>
+
+    <div class="pm-grid-2">${geographyChart}<section class="panel"><div class="pm-panel-head"><div><p class="eyebrow">DIVERSIFICATION</p><h2>Currency and manager concentration</h2></div><p>Currency refers to the proposed subscription class, not the economic currency of underlying assets.</p></div><div class="pm-exposure-grid"><div><div class="pm-block"><h3>Subscription currency profile</h3>${compactBars(currencyTargets)}</div></div><div class="pm-exposure-side"><h3>Largest manager targets</h3><div class="pm-manager-list">${managerRows}</div></div></div><div class="alt-design-grid"><div class="alt-design-stat"><span>Largest single line</span><strong>${largestLine?`${e(largestLine.manager)} · ${percent(largestLine.weight)}`:'—'}</strong><small>${largestLine?money(largestLine.target,c.currency):'—'}</small></div><div class="alt-design-stat"><span>Largest manager exposure</span><strong>${e(largestManager[0])} · ${percent(largestManager[1]/(modelBudget||1)*100)}</strong><small>${money(largestManager[1],c.currency)}</small></div><div class="alt-design-stat"><span>Named managers</span><strong>${managerTotals.size}</strong><small>Across ${investments.length} proposed lines</small></div></div></section></div>
+
+    <section class="panel"><div class="pm-panel-head"><div><p class="eyebrow">IMPLEMENTATION CONTROL</p><h2>Access readiness</h2></div><p>A fund name in the model is not treated as an executable holding until class, eligibility, price and access are evidenced.</p></div><div class="pm-readiness"><div><div class="pm-readiness-bar" aria-label="Implementation readiness by target capital">${readinessBar}</div><div class="pm-readiness-list">${readinessRows}</div></div><div class="pm-next-actions"><h3>Next implementation gates</h3><ol><li>Confirm investor eligibility, minimum ticket and subscription terms for open-ended vehicles.</li><li>Obtain live seller indications, pricing and GP consent for proposed secondary interests.</li><li>Complete comparable fee, carry, liquidity and capital-call documentation.</li><li>Load executed cash flows and manager NAV statements before activating performance metrics.</li></ol></div></div></section>
+
+    <section class="panel"><div class="pm-panel-head"><div><p class="eyebrow">PROPOSED PORTFOLIO</p><h2>Fund and vehicle selection</h2></div><p>Target capital only. Open each review line for manager evidence, class status, fees and access limitations.</p></div><div class="table-scroll" role="region" aria-label="Proposed private markets portfolio. Scroll horizontally for all columns." tabindex="0"><table class="alt-table pm-table"><thead><tr><th>Fund / manager</th><th>Strategy / capital use</th><th>Vehicle / access</th><th class="numeric">Target</th><th>Wave</th><th>Geography / currency</th><th>Implementation status</th></tr></thead><tbody>${tableRows}</tbody></table></div></section>
+
+    <details class="alt-accounting"><summary><strong>Portfolio stress test — illustrative, not expected performance</strong><span>Downside · planning case · upside</span></summary><div class="alt-accounting-body"><p>The sensitivities apply flat one-year class-level assumptions to the full ${money(modelBudget,c.currency,true)} as if invested from day one. They are not manager forecasts, fund IRRs or expected returns.</p><div class="pm-scenario-grid">${scenarioCards}</div><p class="alt-chart-note">Actual private-market cash flows are staged, valuations are periodic and outcomes depend on fees, timing, FX, distributions and the J-curve. None of those effects is captured here.</p></div></details>
+
+    <details class="alt-accounting"><summary><strong>Private-fund reporting framework</strong><span>Commitment · called · unfunded · NAV · DPI · TVPI · XIRR</span></summary><div class="alt-accounting-body"><p>These fields are deliberately inactive until executed subscriptions and dated cash flows exist.</p><div class="pm-reporting-grid"><div class="pm-stat"><span>Commitment</span><strong>${money(actualCommitment,c.currency)}</strong><small>Executed legal commitment</small></div><div class="pm-stat"><span>Paid in</span><strong>${money(capitalCalled,c.currency)}</strong><small>Dated capital calls</small></div><div class="pm-stat"><span>Unfunded</span><strong>${money(Math.max(0,actualCommitment-capitalCalled),c.currency)}</strong><small>Not the model budget</small></div><div class="pm-stat"><span>Distributions</span><strong>${money(distributions,c.currency)}</strong><small>Realised cash returned</small></div><div class="pm-stat"><span>Fund NAV</span><strong>${actualNav===null?'—':money(actualNav,c.currency)}</strong><small>Manager statements</small></div><div class="pm-stat"><span>DPI · RVPI · TVPI · XIRR</span><strong>—</strong><small>Pending complete cash flows</small></div></div></div></details>
+
+    <p class="method-note">Source: ${e(model._meta?.source||'Alternatives model')}, reviewed ${e(tableDateLabel(reviewDate))}. Reporting currency EUR. Target allocation, actual commitments and fund reporting are intentionally separated. Geographic labels describe manager mandates rather than verified company-level look-through. Fictional client case; not an execution instruction.</p>
+  </div>`;
 }
 
 function taxStatus(value, labels) {
