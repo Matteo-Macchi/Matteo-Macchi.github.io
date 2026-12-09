@@ -462,61 +462,29 @@
       border: 1px solid var(--gold-border);
       color: var(--gold);
     }
-    /* ─── LANGUAGES ─── */
-    .languages-section {
-      padding-top: 4.5rem;
-      padding-bottom: 5rem;
-      border-top: 1px solid var(--border);
-    }
+/* ─── LANGUAGES ─── */
 
-    .languages-section h2 {
-      margin-bottom: 2.5rem;
-    }
+.languages-section {
+  padding-top: 2.5rem;
+  padding-bottom: 4rem;
+}
 
-    .languages-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.5rem;
-    }
+.languages-section .section-tag {
+  font-size: 0.82rem;
+}
 
-    .language-card {
-      background: var(--bg-card);
-      border: 1px solid var(--gold-border);
-      padding: 2rem 2.25rem;
-      list-style: none;
-    }
+.languages-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+}
 
-    .language-name {
-      display: block;
-      font-family: var(--serif);
-      font-size: clamp(1.8rem, 2.8vw, 2.4rem);
-      font-weight: 400;
-      line-height: 1.15;
-      color: var(--text-primary);
-      margin-bottom: 0.6rem;
-    }
-
-    .language-level {
-      display: block;
-      color: var(--gold-light);
-      font-size: 0.85rem;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    @media (max-width: 900px) {
-      .languages-section { padding-top: 3.5rem; padding-bottom: 4rem; }
-      .languages-grid { gap: 1rem; }
-      .language-card { padding: 1.5rem; }
-    }
-
-    @media (max-width: 600px) {
-      .languages-section { padding-top: 3rem; padding-bottom: 3rem; }
-      .languages-section h2 { margin-bottom: 1.75rem; }
-      .languages-grid { grid-template-columns: 1fr; gap: 0.85rem; }
-      .language-card { padding: 1.25rem 1.5rem; }
-    }
+.languages-inline strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
     /* ─── PORTFOLIO ─── */
     .portfolio { background: var(--bg-surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 
@@ -959,25 +927,16 @@
 
   </div>
 </section>
-<!-- LANGUAGES -->
-<section class="languages-section" id="languages" aria-labelledby="languages-title">
-  <div class="section-tag">Communication</div>
-  <h2 id="languages-title">Languages</h2>
-  <ul class="languages-grid">
-    <li class="language-card">
-      <span class="language-name">Italian</span>
-      <span class="language-level">Native</span>
-    </li>
-    <li class="language-card">
-      <span class="language-name">English</span>
-      <span class="language-level">Fluent</span>
-    </li>
-    <li class="language-card">
-      <span class="language-name">French</span>
-      <span class="language-level">Basic</span>
-    </li>
-  </ul>
-</section>
+ <!-- LANGUAGES -->
+<section class="languages-section">
+  <div class="section-tag">Languages</div>
+
+  <div class="languages-inline">
+    <span><strong>Italian</strong> · Native</span>
+    <span><strong>English</strong> · Fluent</span>
+    <span><strong>French</strong> · Basic</span>
+  </div>
+</section> 
 
 <!-- PORTFOLIO -->
 <section class="portfolio" id="portfolio">
